@@ -1,0 +1,12 @@
+{
+  "item.rubymod.ruby": "Ruby",
+  "item.rubymod.ruby_sword": "Ruby Sword",
+  "item.rubymod.ruby_dagger": "Ruby Dagger",
+  "item.rubymod.ruby_battle_axe": "Ruby Battle Axe",
+  "item.rubymod.ruby_apple": "Ruby Apple",
+  "item.rubymod.meat_pie": "Meat Pie",
+  "item.rubymod.honey_bread": "Honey Bread",
+  "block.rubymod.ruby_ore": "Ruby Ore",
+  "block.rubymod.ruby_block": "Block of Ruby",
+  "itemGroup.rubymod": "Ruby Mod"
+}

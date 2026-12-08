@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RSR",
+    " S "
+  ],
+  "key": {
+    "R": {
+      "item": "rubymod:ruby"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "rubymod:ruby_battle_axe",
+    "count": 1
+  }
+}

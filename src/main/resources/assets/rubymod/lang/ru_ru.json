@@ -1,0 +1,12 @@
+{
+  "item.rubymod.ruby": "Рубин",
+  "item.rubymod.ruby_sword": "Рубиновый меч",
+  "item.rubymod.ruby_dagger": "Рубиновый кинжал",
+  "item.rubymod.ruby_battle_axe": "Рубиновая секира",
+  "item.rubymod.ruby_apple": "Рубиновое яблоко",
+  "item.rubymod.meat_pie": "Мясной пирог",
+  "item.rubymod.honey_bread": "Медовый хлеб",
+  "block.rubymod.ruby_ore": "Рубиновая руда",
+  "block.rubymod.ruby_block": "Рубиновый блок",
+  "itemGroup.rubymod": "Рубиновый мод"
+}
